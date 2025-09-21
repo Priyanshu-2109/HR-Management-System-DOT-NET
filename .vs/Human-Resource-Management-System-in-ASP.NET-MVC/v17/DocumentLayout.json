@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Project_MVC\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\AttendenceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Project_MVC\\Controllers\\AttendenceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\BenefitController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Project_MVC\\Controllers\\BenefitController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\DivisionController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Project_MVC\\Controllers\\DivisionController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Project_MVC\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Web.config",
+              "RelativeDocumentMoniker": "Project_MVC\\Web.config",
+              "ToolTip": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Web.config",
+              "RelativeToolTip": "Project_MVC\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-21T07:40:31.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AttendenceController.cs",
+              "DocumentMoniker": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\AttendenceController.cs",
+              "RelativeDocumentMoniker": "Project_MVC\\Controllers\\AttendenceController.cs",
+              "ToolTip": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\AttendenceController.cs",
+              "RelativeToolTip": "Project_MVC\\Controllers\\AttendenceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T07:40:02.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BenefitController.cs",
+              "DocumentMoniker": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\BenefitController.cs",
+              "RelativeDocumentMoniker": "Project_MVC\\Controllers\\BenefitController.cs",
+              "ToolTip": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\BenefitController.cs",
+              "RelativeToolTip": "Project_MVC\\Controllers\\BenefitController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T07:39:56.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DivisionController.cs",
+              "DocumentMoniker": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\DivisionController.cs",
+              "RelativeDocumentMoniker": "Project_MVC\\Controllers\\DivisionController.cs",
+              "ToolTip": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\DivisionController.cs",
+              "RelativeToolTip": "Project_MVC\\Controllers\\DivisionController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T07:39:33.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Project_MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Priyanshu\\Desktop\\Human-Resource-Management-System-in-ASP.NET-MVC\\Project_MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Project_MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T07:39:24.275Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 339,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
